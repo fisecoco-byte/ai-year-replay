@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08192c">
+<meta name="color-scheme" content="dark">
+<title>我的 @@year@@ 年度 AI 使用报告</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<main id="app" data-page="0" aria-label="我的 @@year@@ 年度 AI 使用报告" aria-roledescription="年度回放">
+<div id="ambient" aria-hidden="true"></div>
+<header class="chrome">
+  <div class="wordmark"><svg width="33" height="33" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="16" cy="20" r="14.1" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="20" r="5.2" fill="currentColor"/><circle cx="16" cy="20" r="1.35" fill="#142538"/><path d="M5.9 20.8A10.1 10.1 0 0 1 14 10M18.6 29.7A10 10 0 0 0 26.1 20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M27.2.5Q28.6 7.3 35 8.4Q28.4 9.3 27.2 16.5Q25.7 9.4 19.3 8.4Q26 7.1 27.2.5" fill="var(--gold)" stroke="var(--gold)"/></svg><span>AI REPLAY</span></div>
+  <div class="utilities">
+    <button id="info" class="round" aria-label="查看统计说明" title="统计说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="6.7" r="1.4" stroke="none" fill="currentColor"/><path d="M10.2 10.6H12v7M10.1 17.6h4"/></svg></button>
+    <button id="auto" class="round" aria-label="自动翻页" aria-pressed="false" hidden><svg viewBox="0 0 24 24"><path class="goSym" d="M7 4.5 19 12 7 19.5Z" fill="currentColor"/><path class="stopSym" d="M8.5 5.5v13M15.5 5.5v13" stroke-width="3"/></svg></button>
+    <button id="music" class="round" aria-label="播放配乐" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9.2 16.3V6.5l10-2v9.6M9.2 9.5l10-2"/><ellipse cx="6.8" cy="17" rx="2.5" ry="2"/><ellipse cx="16.8" cy="14.9" rx="2.5" ry="2"/><path id="slash" d="M4 4l16 16"/></svg><span class="playing" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>
+  </div>
+  <div class="movie film-year">@@year@@</div>
+</header>
+<div id="pages">
+<section class="slide scene cover on" aria-label="封面" data-name="封面" style="--art:var(--cover);--base:#091a30;--crop:93%;--h:68%">
+  <div class="picture"></div><div class="sky" aria-hidden="true"></div>
+  <div class="copy">
+    <div class="year enter" aria-label="@@year@@"><svg viewBox="0 0 370 145" aria-hidden="true" fill="currentColor">
+      <g transform="rotate(-6 160 80)"><text x="2" y="111" font-size="139" style="font-family:var(--roman);font-style:italic;letter-spacing:-.05em">@@year@@</text>
+      <path d="M4 133Q145 108 302 129Q161 116 4 136M137 138Q195 129 283 134Q206 133 137 140M297 40Q300 56 314 57Q299 59 295 76Q294 59 278 56Q294 55 297 40M324 17Q324 28 336 30Q324 32 321 43Q321 32 310 30Q321 28 324 17"/></g></svg>
+    </div>
+    <h1 class="enter">年度 <i>AI</i> 使用报告</h1>
+    <p class="lede enter">@@teaser@@</p>
+    <button id="start" class="cta enter"><svg viewBox="0 0 20 20"><path d="M5 3.6Q5 1.6 6.7 2.6L17 9Q18.5 10 17 11L6.7 17.4Q5 18.4 5 16.4Z" fill="currentColor"/></svg>开启年度回放</button>
+  </div>
+  <div class="range">@@year@@.@@first@@ <b></b> @@until@@</div>
+</section>
+<section class="slide scene intro" aria-label="开场白" data-name="开场白" style="--art:var(--train);--base:#061c29;--crop:93%;--h:55%" inert>
+  <div class="picture"></div>
+  <div class="copy">
+    <div class="kicker enter">@@first@@ <span>—</span> @@until@@</div>
+    <h2 class="enter">翻过 <i>@@span@@</i> 天，<br>有 <i class="warm">@@days@@</i> 天遇见你。</h2>
+    <p class="enter">@@ab@@</p>
+    <p class="enter">@@ac@@</p>
+  </div>
+</section>
+<section class="slide numbers" aria-label="对话唱片" data-name="对话唱片" style="--base:#092530" inert>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="copy">
+    <div class="kicker enter">你的对话唱片</div>
+    <h2 class="large enter"><i>@@messages@@</i><span>条消息</span></h2>
+    <p class="enter">你和 AI 的 <em>@@sessions@@ 段</em>对话里，<br>@@follow@@</p>
+    <p class="enter">@@streak@@</p>
+    <button id="breakdown" class="plain enter">查看各工具的记录 <svg viewBox="0 0 16 16"><path d="m5 3 5 5-5 5"/></svg></button>
+  </div>
+  <div class="monthstage">
+    <div class="monthdisc" id="monthdisc">
+      <div class="vinyl"></div>
+      <svg id="rays" viewBox="-300 -300 600 600" aria-label="每日消息量，刻线越长消息越多"></svg>
+      <div class="label" aria-live="polite"><div class="pins">✦</div><b id="mm"></b><strong id="mc"></strong><span id="md"></span></div>
+    </div>
+    <div class="month-controls">
+      <button aria-label="上个月" id="minus" class="arrow"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="monthly" id="monthly" aria-live="polite"></div>
+      <button aria-label="下个月" id="plus" class="arrow"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+<section class="slide scene books" aria-label="年度用量" data-name="年度用量" style="--art:var(--books);--base:#071c2e;--crop:91%;--h:53%" inert>
+  <div class="picture"></div>
+  <div class="copy">
+    <div class="kicker enter">@@tools@@ 款本地 Agent <span>/</span> 年度用量</div>
+    <div class="units enter" role="group" aria-label="选择 Token 统计范围"><button aria-pressed="true">全部处理量</button><button aria-pressed="false">扣除缓存读取</button><button aria-pressed="false">仅看输出</button></div>
+    <div class="bookstat enter" aria-live="polite">
+      <h2 class="large"><i id="bill"></i><span id="billunit"></span></h2>
+      <p id="booksText"></p>
+    </div>
+    <p id="explain" class="enter"></p>
+    <div class="footnote enter">按每页 500 Token、每本 300 页换算</div>
+    <button class="plain enter" id="toknotes">查看用量明细 <svg viewBox="0 0 16 16"><path d="m5 3 5 5-5 5"/></svg></button>
+  </div>
+</section>
+<section class="slide scene pm" aria-label="黄金时段" data-name="黄金时段" style="--art:var(--day);--base:#071c27;--crop:93%;--h:55%" inert>
+  <div class="picture"></div>
+  <div class="copy">
+    <div class="kicker enter">一天里的高音</div>
+    <h2 class="enter">@@hour@@ 点，<br>你最有话说。</h2>
+    <p class="enter">在 @@window@@ 这一小时里，<br>你累计发了 <em>@@hourcount@@ 条</em>消息。</p>
+    <div class="clock enter">
+     <div id="hourly" role="group" aria-label="点选小时，查看消息数"></div>
+     <div class="axis" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+     <div class="hour-readout" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<section class="slide scene late" aria-label="钟表记忆" data-name="钟表记忆" style="--art:var(--night);--base:#081830;--crop:94%;--h:63%" inert>
+  <div class="picture"></div><div class="rain"></div>
+  <div class="copy">
+    <div class="kicker enter">@@when@@ <span>/</span> @@nightTitle@@</div>
+    <h2 class="large enter"><i>@@late@@</i></h2>
+    <p class="enter">@@night@@</p>
+    <div class="quotation enter">@@quote@@</div>
+    <p class="enter">@@nightTail@@</p>
+  </div>
+</section>
+<section class="slide records" aria-label="工具歌单" data-name="工具歌单" style="--base:#1c2033" inert>
+ <div class="copy">
+  <div class="kicker enter">本地调用 <span>/</span> 含自动任务</div>
+  <h2 class="enter">你的工具歌单</h2>
+  <div class="chart-legend enter"><span>按处理总量排序</span><span>Token</span></div>
+  <div id="tracklist" class="enter" role="group" aria-label="选择工具查看调用与用量明细"></div>
+ </div>
+ <div class="deck">
+  <div class="album">
+   <div class="vinyl"><div></div></div>
+   <div class="sleeve">
+     <div class="jacket"></div>
+     <div class="folio">AI REPLAY <span>@@year@@</span></div>
+     <div class="album-title"></div>
+   </div>
+  </div>
+  <div id="agentText" aria-live="polite"></div>
+ </div>
+</section>
+<section class="slide scene bit" aria-label="单曲循环" data-name="单曲循环" style="--art:var(--tape);--base:#071c27;--crop:89%;--h:52%" inert>
+  <div class="picture"></div>
+  <div class="copy">
+    <div class="kicker enter">@@shortScope@@</div>
+    <h2 class="enter">@@catch@@</h2>
+    <p class="enter">@@few@@</p>
+    <ul class="refrain enter">@@refrain@@</ul>
+  </div>
+</section>
+<section class="slide scene film" aria-label="幕后合奏" data-name="幕后合奏" style="--art:var(--cinema);--base:#081929;--crop:97%;--h:55%" inert>
+  <div class="picture"></div>
+  <div class="copy">
+    <div class="kicker enter">@@duet@@</div>
+    <h2 class="enter">模型在幕后，<br>你在指挥席。</h2>
+    <p class="enter">@@lead@@</p>
+    <p class="enter">@@second@@</p>
+  </div>
+</section>
+<section class="slide scene end" aria-label="年度单曲" data-name="年度单曲" style="--art:var(--dawn);--base:#091b2f;--crop:89%;--h:59%" inert>
+  <div class="picture"></div>
+  <div class="copy">
+    <div class="kicker enter">你的年度单曲</div>
+    <h2 class="finaltitle enter">《@@title@@》</h2>
+    <p class="enter">@@closing@@</p>
+    <p class="enter sign">留给明年的第一句，就用它吧。</p>
+    <div class="actions enter"><a id="save" download="@@year@@-我的AI年度单曲.png" class="cta"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>保存海报</a><button id="replay" class="plain"><svg viewBox="0 0 24 24"><path d="M4 9a8.5 8.5 0 1 1 1 8M4 3v6h6"/></svg>再看一遍</button></div>
+    <div class="movie closing">@@mini@@</div>
+  </div>
+</section>
+</div>
+<footer id="footer" class="chrome" hidden>
+ <div class="chapter"><span id="chapIndex"></span><span id="chapTitle"></span></div>
+ <nav id="progress" aria-label="选择章节"></nav>
+ <div class="navbuttons">
+   <button id="back" class="round" aria-label="上一页"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+   <button id="next" class="round" aria-label="下一页"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+ </div>
+</footer>
+<div id="live" aria-live="polite" class="sr"></div>
+<div class="movie moviefoot"><span id="sceneName"></span><span>@@year@@.@@first@@　—　@@until@@</span></div>
+<div id="toast" role="status"></div>
+</main>
+<dialog id="notes" aria-labelledby="heading">
+ <div class="modhead"><h2 id="heading">这张唱片怎么录成的</h2><button class="round" id="close" aria-label="关闭说明" autofocus><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+ <div class="modcopy">
+  <h3>统计范围</h3>
+  <p>按本机时区，统计 @@year@@ 年截至 @@until@@ 的可用记录。缺失或清理过的记录无法补算。@@coverage@@</p>
+  <div id="messageDetail"><h3 id="msgScope">发言记录</h3>
+  <table aria-label="发言统计"><thead><tr><th>工具</th><th>消息</th><th>对话</th><th>活跃天数</th></tr></thead><tbody></tbody><tfoot><tr><td>合计</td><td>@@messages@@</td><td>@@sessions@@</td><td>@@days@@</td></tr></tfoot></table>
+  <p>同一天跨工具使用只算一天。按会话计对话，按用户输入计消息，尽量过滤自动任务与系统回执。常用语只匹配通用短词。小时图按全天累计消息数绘制。</p></div>
+  <div id="tokenDetail"><h3 id="tokenScope">本地 Agent 用量</h3>
+  <p>合计 <strong id="bigTotal"></strong> Token，包含自动化和子代理。用量记录共 @@calls@@ 次。一次输入可能触发多次模型调用。</p>
+  <dl class="tokenSummary"></dl>
+  <p>总量为输入与输出之和，输入已含已知缓存读写。重复处理上下文也计入，不能直接换算费用或原创文字。类比按每页 500 Token、每本 300 页、每年 365 天。</p>
+  <div id="agentDetails"></div>
+  <p>@@sourcesNote@@</p></div>
+  <p>本报告仅保存汇总数据与所用素材，不包含会话正文。@@mediaNote@@</p>
+ </div>
+</dialog>
+<audio id="score" preload="metadata" loop></audio>
+<script>const SCORE_MP3="__AUDIO__";const D=__DATA__;</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

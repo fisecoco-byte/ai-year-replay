@@ -1,0 +1,59 @@
+.shoot .utilities,.shoot #footer,.shoot .range,.shoot #start,.shoot #breakdown,.shoot .actions,.shoot .arrow,.shoot #toast,.shoot .hour-readout{display:none!important}
+.shoot .movie{display:flex!important}
+.shoot .film-year{font:italic 21px var(--roman);color:var(--gold);letter-spacing:.04em}
+.shoot #app[data-page="0"] .film-year{display:none!important}
+.shoot header{top:4.2%}
+.shoot .moviefoot{position:absolute;bottom:3.8%;left:var(--gutter);right:var(--gutter);letter-spacing:.085em;justify-content:space-between;align-items:center;color:#fff6d9dc;font-size:11px;z-index:10;text-shadow:0 1px 5px #041120}
+.shoot .moviefoot span:first-child{color:var(--gold);letter-spacing:.15em}
+.shoot .scene .copy{top:12.7%}
+.shoot .scene.cover .copy{top:13.8%}
+.shoot .cover .year{width:23svh}
+.shoot .cover .picture{height:64%}
+.shoot .scene.pm .picture{height:54%}
+.shoot .scene.late .picture{height:54%}
+.shoot .scene.film .picture{height:50%}
+.shoot .scene.intro .picture{height:54%}
+.shoot .end .picture{height:55%}
+.shoot .scene.end .copy{top:13.5%}
+.shoot .cover h1{font-size:10.25vw}
+.shoot .closing{font-size:.83em;color:var(--gold);letter-spacing:0;margin-top:1.3em}
+.shoot .deck,.shoot .monthstage{bottom:10.4%}
+.shoot .monthdisc{--width:min(86vw,44svh)}
+.shoot .monthly{font-size:1em}
+.shoot .monthstage{gap:.28em}
+.shoot .album{--size:23svh}
+.shoot .album-title{font:600 calc(var(--size)*.09)/1.2 var(--serif);letter-spacing:.035em}
+.shoot .copy p{letter-spacing:0}
+.shoot .slide,.shoot *,.shoot :after,.shoot :before{transition:none!important;animation:none!important}
+.shoot .hour-readout{display:none}
+.shoot .slide.on .copy .enter{will-change:transform,opacity}
+.shoot .numbers .copy p{margin-top:.95em}
+.shoot .refrain i:after{transform:scaleX(var(--growing,1))}
+.shoot .sky,.shoot .rain{z-index:2}
+.shoot #hourly button:before{transform:scaleY(var(--bar,1))}
+.shoot .rain i{transform-origin:center}
+.shoot .slide:after{background:linear-gradient(0deg,#011222d6,transparent 15%)}
+.shoot .pm .clock{margin-top:1.2em}
+.shoot .intro h2,.shoot .late .quotation{white-space:nowrap}
+.shoot .pm .picture{height:48.6%}
+.shoot .records .deck{bottom:11%}
+.shoot #agentText{margin-top:1.5em}
+.shoot .night-streak{height:1px;position:absolute;width:21%;background:linear-gradient(90deg,#ffd69c,transparent);transform-origin:left center;pointer-events:none;z-index:3;border-radius:60%}
+.shoot .night-streak:before{content:"";display:block;width:2px;height:2px;background:#fff5c6;box-shadow:0 0 6px 1px #ffc96e;border-radius:50%}
+.shoot .glow{position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse at var(--x) var(--y),#ff982e35,transparent 36%);mix-blend-mode:screen;pointer-events:none}
+.shoot .projbeam{position:absolute;inset:0;z-index:2;mix-blend-mode:screen;background:linear-gradient(161deg,#ffd59d0a,#f4c89022);clip-path:polygon(0 54%,100% 57%,100% 84%,0 54%)}
+.shoot .bit .picture{height:51%}
+.shoot .records .album{--size:19svh}
+.shoot .records .deck{bottom:10svh}
+.shoot .books .units,.shoot #toknotes{display:none!important}
+.shoot .books .large{font-size:16vw}
+.shoot .books .footnote{font-size:.8em;margin-top:.5em}
+.shoot .books .kicker{margin-bottom:1.35em}
+.shoot .books #explain{margin-top:1.2em}
+.shoot .books .picture{height:55%}
+.shoot .books .copy{top:14.4%}
+.shoot .records .album-title{font:italic calc(var(--size)*.104) var(--roman)}
+.shoot .intro h2{font-size:8.1vw}
+.shoot .film .picture{height:52%}
+.shoot .records .track{height:4.96svh}
+.shoot #agentText{font-size:13.5px}

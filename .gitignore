@@ -1,0 +1,20 @@
+# Generated reports and local runtime files
+/outputs/
+/work/
+/art/
+/dist/
+*.zip
+*.mp4
+*.png
+*.json
+*.jsonl
+*.db
+*.sqlite*
+*.log
+*.html
+!assets/template.html
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 年度回放"
+  short_description: "汇总本机 AI 使用记录，生成带音乐的年度互动报告和海报，保护项目隐私"
+  default_prompt: "使用 $ai-year-replay 生成我今年的 AI 年度回放，含本地 Agent 用量、书本换算、离线音乐网页和分享海报。"
